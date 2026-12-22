@@ -1,0 +1,42 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: write # needed to attach zips to a release on version tags
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - run: npm run build:firefox
+      - run: npm run lint:firefox
+      - run: npm run zip && npm run zip:firefox
+        env:
+          WXT_CONTACT_EMAIL: ${{ vars.WXT_CONTACT_EMAIL }}
+      - name: Attach builds to the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A release that already has files was published by hand; leave it alone.
+          count=$(gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets | length' || echo 0)
+          if [ "$count" != "0" ]; then exit 0; fi
+          cd .output
+          for f in citeklik-*-firefox.zip; do cp "$f" "${f%.zip}.xpi"; done
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 ||
+            gh release create "$GITHUB_REF_NAME" --generate-notes
+          gh release upload "$GITHUB_REF_NAME" citeklik-*-chrome.zip citeklik-*-firefox.zip citeklik-*-firefox.xpi citeklik-*-sources.zip --clobber

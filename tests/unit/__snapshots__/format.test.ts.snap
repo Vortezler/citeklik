@@ -1,0 +1,259 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`formatting > apa: author counts > 1 authors 1`] = `
+{
+  "full": "AuthorA, K. (2013). Nanometre-scale thermometry in a living cell. Nature, 500(7460), 54–58. https://doi.org/10.1038/nature12373",
+  "short": "(AuthorA, 2013)",
+}
+`;
+
+exports[`formatting > apa: author counts > 2 authors 1`] = `
+{
+  "full": "AuthorA, K., & AuthorB, K. (2013). Nanometre-scale thermometry in a living cell. Nature, 500(7460), 54–58. https://doi.org/10.1038/nature12373",
+  "short": "(AuthorA & AuthorB, 2013)",
+}
+`;
+
+exports[`formatting > apa: author counts > 3 authors 1`] = `
+{
+  "full": "AuthorA, K., AuthorB, K., & AuthorC, K. (2013). Nanometre-scale thermometry in a living cell. Nature, 500(7460), 54–58. https://doi.org/10.1038/nature12373",
+  "short": "(AuthorA et al., 2013)",
+}
+`;
+
+exports[`formatting > apa: author counts > 8 authors 1`] = `
+{
+  "full": "AuthorA, K., AuthorB, K., AuthorC, K., AuthorD, K., AuthorE, K., AuthorF, K., AuthorG, K., & AuthorH, K. (2013). Nanometre-scale thermometry in a living cell. Nature, 500(7460), 54–58. https://doi.org/10.1038/nature12373",
+  "short": "(AuthorA et al., 2013)",
+}
+`;
+
+exports[`formatting > apa: author counts > 25 authors 1`] = `
+{
+  "full": "AuthorA, K., AuthorB, K., AuthorC, K., AuthorD, K., AuthorE, K., AuthorF, K., AuthorG, K., AuthorH, K., AuthorI, K., AuthorJ, K., AuthorK, K., AuthorL, K., AuthorM, K., AuthorN, K., AuthorO, K., AuthorP, K., AuthorQ, K., AuthorR, K., AuthorS, K., … AuthorY, K. (2013). Nanometre-scale thermometry in a living cell. Nature, 500(7460), 54–58. https://doi.org/10.1038/nature12373",
+  "short": "(AuthorA et al., 2013)",
+}
+`;
+
+exports[`formatting > apa: missing volume, issue, pages, DOI > no doi 1`] = `"Kucsko, G., Maurer, P. C., Yao, N. Y., Kubo, M., Noh, H. J., Lo, P. K., Park, H., & Lukin, M. D. (2013). Nanometre-scale thermometry in a living cell. Nature, 500(7460), 54–58. https://www.nature.com/articles/nature12373"`;
+
+exports[`formatting > apa: missing volume, issue, pages, DOI > no issue 1`] = `"Kucsko, G., Maurer, P. C., Yao, N. Y., Kubo, M., Noh, H. J., Lo, P. K., Park, H., & Lukin, M. D. (2013). Nanometre-scale thermometry in a living cell. Nature, 500, 54–58. https://doi.org/10.1038/nature12373"`;
+
+exports[`formatting > apa: missing volume, issue, pages, DOI > no pages 1`] = `"Kucsko, G., Maurer, P. C., Yao, N. Y., Kubo, M., Noh, H. J., Lo, P. K., Park, H., & Lukin, M. D. (2013). Nanometre-scale thermometry in a living cell. Nature, 500(7460). https://doi.org/10.1038/nature12373"`;
+
+exports[`formatting > apa: missing volume, issue, pages, DOI > no volume 1`] = `"Kucsko, G., Maurer, P. C., Yao, N. Y., Kubo, M., Noh, H. J., Lo, P. K., Park, H., & Lukin, M. D. (2013). Nanometre-scale thermometry in a living cell. Nature, (7460), 54–58. https://doi.org/10.1038/nature12373"`;
+
+exports[`formatting > chicago-author-date: author counts > 1 authors 1`] = `
+{
+  "full": "AuthorA, Kim. 2013. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500 (7460): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA 2013)",
+}
+`;
+
+exports[`formatting > chicago-author-date: author counts > 2 authors 1`] = `
+{
+  "full": "AuthorA, Kim, and Kim AuthorB. 2013. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500 (7460): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA and AuthorB 2013)",
+}
+`;
+
+exports[`formatting > chicago-author-date: author counts > 3 authors 1`] = `
+{
+  "full": "AuthorA, Kim, Kim AuthorB, and Kim AuthorC. 2013. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500 (7460): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA et al. 2013)",
+}
+`;
+
+exports[`formatting > chicago-author-date: author counts > 8 authors 1`] = `
+{
+  "full": "AuthorA, Kim, Kim AuthorB, Kim AuthorC, et al. 2013. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500 (7460): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA et al. 2013)",
+}
+`;
+
+exports[`formatting > chicago-author-date: author counts > 25 authors 1`] = `
+{
+  "full": "AuthorA, Kim, Kim AuthorB, Kim AuthorC, et al. 2013. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500 (7460): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA et al. 2013)",
+}
+`;
+
+exports[`formatting > chicago-author-date: missing volume, issue, pages, DOI > no doi 1`] = `"Kucsko, G., P. C. Maurer, N. Y. Yao, et al. 2013. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500 (7460): 54–58. https://www.nature.com/articles/nature12373."`;
+
+exports[`formatting > chicago-author-date: missing volume, issue, pages, DOI > no issue 1`] = `"Kucsko, G., P. C. Maurer, N. Y. Yao, et al. 2013. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500 (August): 54–58. https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > chicago-author-date: missing volume, issue, pages, DOI > no pages 1`] = `"Kucsko, G., P. C. Maurer, N. Y. Yao, et al. 2013. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500 (7460). https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > chicago-author-date: missing volume, issue, pages, DOI > no volume 1`] = `"Kucsko, G., P. C. Maurer, N. Y. Yao, et al. 2013. “Nanometre-Scale Thermometry in a Living Cell.” Nature, no. 7460 (August): 54–58. https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > chicago-notes: author counts > 1 authors 1`] = `
+{
+  "full": "AuthorA, Kim. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500, no. 7460 (2013): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "Kim AuthorA, “Nanometre-Scale Thermometry in a Living Cell,” Nature 500, no. 7460 (2013): 54–58, https://doi.org/10.1038/nature12373.",
+}
+`;
+
+exports[`formatting > chicago-notes: author counts > 2 authors 1`] = `
+{
+  "full": "AuthorA, Kim, and Kim AuthorB. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500, no. 7460 (2013): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "Kim AuthorA and Kim AuthorB, “Nanometre-Scale Thermometry in a Living Cell,” Nature 500, no. 7460 (2013): 54–58, https://doi.org/10.1038/nature12373.",
+}
+`;
+
+exports[`formatting > chicago-notes: author counts > 3 authors 1`] = `
+{
+  "full": "AuthorA, Kim, Kim AuthorB, and Kim AuthorC. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500, no. 7460 (2013): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "Kim AuthorA et al., “Nanometre-Scale Thermometry in a Living Cell,” Nature 500, no. 7460 (2013): 54–58, https://doi.org/10.1038/nature12373.",
+}
+`;
+
+exports[`formatting > chicago-notes: author counts > 8 authors 1`] = `
+{
+  "full": "AuthorA, Kim, Kim AuthorB, Kim AuthorC, et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500, no. 7460 (2013): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "Kim AuthorA et al., “Nanometre-Scale Thermometry in a Living Cell,” Nature 500, no. 7460 (2013): 54–58, https://doi.org/10.1038/nature12373.",
+}
+`;
+
+exports[`formatting > chicago-notes: author counts > 25 authors 1`] = `
+{
+  "full": "AuthorA, Kim, Kim AuthorB, Kim AuthorC, et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500, no. 7460 (2013): 54–58. https://doi.org/10.1038/nature12373.",
+  "short": "Kim AuthorA et al., “Nanometre-Scale Thermometry in a Living Cell,” Nature 500, no. 7460 (2013): 54–58, https://doi.org/10.1038/nature12373.",
+}
+`;
+
+exports[`formatting > chicago-notes: missing volume, issue, pages, DOI > no doi 1`] = `"Kucsko, G., P. C. Maurer, N. Y. Yao, et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500, no. 7460 (2013): 54–58. https://www.nature.com/articles/nature12373."`;
+
+exports[`formatting > chicago-notes: missing volume, issue, pages, DOI > no issue 1`] = `"Kucsko, G., P. C. Maurer, N. Y. Yao, et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500 (August 2013): 54–58. https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > chicago-notes: missing volume, issue, pages, DOI > no pages 1`] = `"Kucsko, G., P. C. Maurer, N. Y. Yao, et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature 500, no. 7460 (2013). https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > chicago-notes: missing volume, issue, pages, DOI > no volume 1`] = `"Kucsko, G., P. C. Maurer, N. Y. Yao, et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature, no. 7460 (August 2013): 54–58. https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > harvard: author counts > 1 authors 1`] = `
+{
+  "full": "AuthorA, K. (2013) ‘Nanometre-scale thermometry in a living cell’, Nature, 500(7460), pp. 54–58. Available at: https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA, 2013)",
+}
+`;
+
+exports[`formatting > harvard: author counts > 2 authors 1`] = `
+{
+  "full": "AuthorA, K. and AuthorB, K. (2013) ‘Nanometre-scale thermometry in a living cell’, Nature, 500(7460), pp. 54–58. Available at: https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA and AuthorB, 2013)",
+}
+`;
+
+exports[`formatting > harvard: author counts > 3 authors 1`] = `
+{
+  "full": "AuthorA, K., AuthorB, K. and AuthorC, K. (2013) ‘Nanometre-scale thermometry in a living cell’, Nature, 500(7460), pp. 54–58. Available at: https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA, AuthorB and AuthorC, 2013)",
+}
+`;
+
+exports[`formatting > harvard: author counts > 8 authors 1`] = `
+{
+  "full": "AuthorA, K. et al. (2013) ‘Nanometre-scale thermometry in a living cell’, Nature, 500(7460), pp. 54–58. Available at: https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA et al., 2013)",
+}
+`;
+
+exports[`formatting > harvard: author counts > 25 authors 1`] = `
+{
+  "full": "AuthorA, K. et al. (2013) ‘Nanometre-scale thermometry in a living cell’, Nature, 500(7460), pp. 54–58. Available at: https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA et al., 2013)",
+}
+`;
+
+exports[`formatting > harvard: missing volume, issue, pages, DOI > no doi 1`] = `"Kucsko, G. et al. (2013) ‘Nanometre-scale thermometry in a living cell’, Nature, 500(7460), pp. 54–58. Available at: https://www.nature.com/articles/nature12373."`;
+
+exports[`formatting > harvard: missing volume, issue, pages, DOI > no issue 1`] = `"Kucsko, G. et al. (2013) ‘Nanometre-scale thermometry in a living cell’, Nature, 500, pp. 54–58. Available at: https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > harvard: missing volume, issue, pages, DOI > no pages 1`] = `"Kucsko, G. et al. (2013) ‘Nanometre-scale thermometry in a living cell’, Nature, 500(7460). Available at: https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > harvard: missing volume, issue, pages, DOI > no volume 1`] = `"Kucsko, G. et al. (2013) ‘Nanometre-scale thermometry in a living cell’, Nature, (7460), pp. 54–58. Available at: https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > ieee: author counts > 1 authors 1`] = `
+{
+  "full": "[1] K. AuthorA, “Nanometre-scale thermometry in a living cell,” Nature, vol. 500, no. 7460, pp. 54–58, Aug. 2013, doi: 10.1038/nature12373.",
+  "short": "[1]",
+}
+`;
+
+exports[`formatting > ieee: author counts > 2 authors 1`] = `
+{
+  "full": "[1] K. AuthorA and K. AuthorB, “Nanometre-scale thermometry in a living cell,” Nature, vol. 500, no. 7460, pp. 54–58, Aug. 2013, doi: 10.1038/nature12373.",
+  "short": "[1]",
+}
+`;
+
+exports[`formatting > ieee: author counts > 3 authors 1`] = `
+{
+  "full": "[1] K. AuthorA, K. AuthorB, and K. AuthorC, “Nanometre-scale thermometry in a living cell,” Nature, vol. 500, no. 7460, pp. 54–58, Aug. 2013, doi: 10.1038/nature12373.",
+  "short": "[1]",
+}
+`;
+
+exports[`formatting > ieee: author counts > 8 authors 1`] = `
+{
+  "full": "[1] K. AuthorA et al., “Nanometre-scale thermometry in a living cell,” Nature, vol. 500, no. 7460, pp. 54–58, Aug. 2013, doi: 10.1038/nature12373.",
+  "short": "[1]",
+}
+`;
+
+exports[`formatting > ieee: author counts > 25 authors 1`] = `
+{
+  "full": "[1] K. AuthorA et al., “Nanometre-scale thermometry in a living cell,” Nature, vol. 500, no. 7460, pp. 54–58, Aug. 2013, doi: 10.1038/nature12373.",
+  "short": "[1]",
+}
+`;
+
+exports[`formatting > ieee: missing volume, issue, pages, DOI > no doi 1`] = `"[1] G. Kucsko et al., “Nanometre-scale thermometry in a living cell,” Nature, vol. 500, no. 7460, pp. 54–58, Aug. 2013, [Online]. Available: https://www.nature.com/articles/nature12373"`;
+
+exports[`formatting > ieee: missing volume, issue, pages, DOI > no issue 1`] = `"[1] G. Kucsko et al., “Nanometre-scale thermometry in a living cell,” Nature, vol. 500, pp. 54–58, Aug. 2013, doi: 10.1038/nature12373."`;
+
+exports[`formatting > ieee: missing volume, issue, pages, DOI > no pages 1`] = `"[1] G. Kucsko et al., “Nanometre-scale thermometry in a living cell,” Nature, vol. 500, no. 7460, Aug. 2013, doi: 10.1038/nature12373."`;
+
+exports[`formatting > ieee: missing volume, issue, pages, DOI > no volume 1`] = `"[1] G. Kucsko et al., “Nanometre-scale thermometry in a living cell,” Nature, no. 7460, pp. 54–58, Aug. 2013, doi: 10.1038/nature12373."`;
+
+exports[`formatting > mla: author counts > 1 authors 1`] = `
+{
+  "full": "AuthorA, Kim. “Nanometre-Scale Thermometry in a Living Cell.” Nature, vol. 500, no. 7460, Aug. 2013, pp. 54–58, https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA)",
+}
+`;
+
+exports[`formatting > mla: author counts > 2 authors 1`] = `
+{
+  "full": "AuthorA, Kim, and Kim AuthorB. “Nanometre-Scale Thermometry in a Living Cell.” Nature, vol. 500, no. 7460, Aug. 2013, pp. 54–58, https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA and AuthorB)",
+}
+`;
+
+exports[`formatting > mla: author counts > 3 authors 1`] = `
+{
+  "full": "AuthorA, Kim, et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature, vol. 500, no. 7460, Aug. 2013, pp. 54–58, https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA et al.)",
+}
+`;
+
+exports[`formatting > mla: author counts > 8 authors 1`] = `
+{
+  "full": "AuthorA, Kim, et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature, vol. 500, no. 7460, Aug. 2013, pp. 54–58, https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA et al.)",
+}
+`;
+
+exports[`formatting > mla: author counts > 25 authors 1`] = `
+{
+  "full": "AuthorA, Kim, et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature, vol. 500, no. 7460, Aug. 2013, pp. 54–58, https://doi.org/10.1038/nature12373.",
+  "short": "(AuthorA et al.)",
+}
+`;
+
+exports[`formatting > mla: missing volume, issue, pages, DOI > no doi 1`] = `"Kucsko, G., et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature, vol. 500, no. 7460, Aug. 2013, pp. 54–58, https://www.nature.com/articles/nature12373."`;
+
+exports[`formatting > mla: missing volume, issue, pages, DOI > no issue 1`] = `"Kucsko, G., et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature, vol. 500, Aug. 2013, pp. 54–58, https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > mla: missing volume, issue, pages, DOI > no pages 1`] = `"Kucsko, G., et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature, vol. 500, no. 7460, Aug. 2013, https://doi.org/10.1038/nature12373."`;
+
+exports[`formatting > mla: missing volume, issue, pages, DOI > no volume 1`] = `"Kucsko, G., et al. “Nanometre-Scale Thermometry in a Living Cell.” Nature, no. 7460, Aug. 2013, pp. 54–58, https://doi.org/10.1038/nature12373."`;
